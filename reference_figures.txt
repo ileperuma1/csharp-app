@@ -1,0 +1,76 @@
+REFERENCE FIGURES - computed by the original Flask/Python app (calc.py) for 2026-10
+Compare these with the same month in the C# desktop app (values to 2 decimals).
+
+== DASHBOARD ==
+employees        15
+epf              5
+casual           10
+pluckers         12
+field_emps       13
+other_emps       1
+days_supplied    15
+kgs              1769.00
+avg_kg           18.62
+factory_kg       1817.00
+work_days        211.50
+difference       48.00
+exp grand        302250.00   plucking 142500.00   other works 159750.00
+plucking total   1769.00   days plucked 15
+
+== PAYROLL ==
+name                         work_days      gross      epf8   earnings    weekly  festival     loans        net     epf12       etf
+Sumith Dissanayaka               30.00   30000.00   2400.00   27600.00  23000.00      0.00      0.00    4600.00   3600.00    900.00
+Kumari.D                         21.00   28350.00   2268.00   29232.00  13000.00      0.00      0.00   16232.00   3402.00    850.50
+Pushpa.S                         10.50   14175.00   1134.00   14616.00   9000.00      0.00      0.00    5616.00   1701.00    425.25
+Amali.S                          15.00   20250.00   1620.00   20880.00      0.00      0.00      0.00   20880.00   2430.00    607.50
+Muttulingam.M                    22.00   29700.00   2376.00   30624.00  11000.00      0.00      0.00   19624.00   3564.00    891.00
+Indrani                          12.50   18750.00      0.00   18750.00  18750.00      0.00      0.00       0.00      0.00      0.00
+Thangaraja                        8.50   12750.00      0.00   12750.00  12750.00      0.00      0.00       0.00      0.00      0.00
+Muniamma                         15.50   23250.00      0.00   23250.00  23250.00      0.00      0.00       0.00      0.00      0.00
+Chandrakumari                     9.00   13500.00      0.00   13500.00  13500.00      0.00      0.00       0.00      0.00      0.00
+Mallika                          15.50   23250.00      0.00   23250.00  23250.00      0.00      0.00       0.00      0.00      0.00
+Saroja                           14.50   21750.00      0.00   21750.00  21750.00      0.00      0.00       0.00      0.00      0.00
+Thangeshwari                     17.50   26250.00      0.00   26250.00  26250.00      0.00      0.00       0.00      0.00      0.00
+Kamachi                          14.50   21750.00      0.00   21750.00  21750.00      0.00      0.00       0.00      0.00      0.00
+Sangitha                          4.50    6750.00      0.00    6750.00   6750.00      0.00      0.00       0.00      0.00      0.00
+Walliamma                         1.00    1500.00      0.00    1500.00   1500.00      0.00      0.00       0.00      0.00      0.00
+TOTAL                           211.50  291975.00   9798.00  292452.00 225500.00      0.00      0.00   66952.00  14697.00   3674.25
+
+== LEDGER ==
+INCOME   Green Leaf Selling                                         0.00
+INCOME   Coconut                                                25500.00
+INCOME   Betelnut                                                1900.00
+INCOME   Mangosteen                                                 0.00
+INCOME   Durian                                                     0.00
+INCOME   Pepper                                                 30000.00
+INCOME   Other Income                                               0.00
+EXPENSE  EPF / ETF Employees Salary (net)                       66952.00
+EXPENSE  Non-EPF Employees Salary (net)                             0.00
+EXPENSE  Weekly Advance Paid                                   225500.00
+EXPENSE  Festival Advance Granted                                   0.00
+EXPENSE  Loans Granted                                         160000.00
+EXPENSE  EPF Contribution (8% + 12%)                            24495.00
+EXPENSE  ETF Contribution (3%)                                   3674.25
+EXPENSE  Electricity Bill                                       20000.00
+EXPENSE  Telephone Bill                                             0.00
+EXPENSE  Water Bill                                                 0.00
+EXPENSE  Fertilizer                                                 0.00
+EXPENSE  Chemicals / Weedicide                                      0.00
+EXPENSE  Fuel / Transport                                        7740.00
+EXPENSE  Repairs & Maintenance                                      0.00
+EXPENSE  Tools & Equipment                                          0.00
+EXPENSE  Other Expenses (Memo)                                      0.00
+EXPENSE  Other / Unlisted Expenses (typed categories)          227444.00
+TOTAL INCOME 57400.00   TOTAL EXPENDITURE 735805.25   NET -678405.25
+
+== FESTIVAL ADVANCE / LOANS (totals) ==
+festival_advance {'prev_balance': 0.0, 'prev_installment': 0.0, 'granted': 0.0, 'total': 0.0, 'manual': 0.0, 'auto': 0.0, 'deduction': 0.0, 'balance': 0.0, 'next_installment': 0.0}
+loans {'prev_balance': 38000.0, 'prev_installment': 0.0, 'granted': 160000.0, 'total': 198000.0, 'manual': 0.0, 'auto': 0.0, 'deduction': 0.0, 'balance': 198000.0, 'next_installment': 16000.0}
+
+== COCONUT ==
+{'trees': 100, 'nuts': 791.0, 'amount': 51000.0, 'times': 68, 'auto': 76.0, 'manual': 0, 'charge': 76.0, 'avg_nuts': 7.91, 'net': 50924.0}
+
+== OTHER CROPS ==
+Betelnut             qty 0.00 amount 0.00
+Pepper               qty 0.00 amount 0.00
+Durian               qty 0.00 amount 0.00
